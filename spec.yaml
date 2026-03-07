@@ -1,0 +1,8 @@
+name: bdd-pbt-spec
+version: 0.1.0
+description: Conformance spec for BDD property-based testing plugins
+rids:
+  - RID-PBT-STRAT-001..019
+  - RID-PBT-ASSUM-001..014
+  - RID-PBT-TAG-001..004
+  - RID-PBT-EXEC-001..003
